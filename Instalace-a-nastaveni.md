@@ -69,11 +69,29 @@ Protokolový log obsahuje identifikátory zařízení a může vytvářet velké
 záznamů. Zapínejte jej pouze při diagnostice a po zachycení problému jej opět
 vypněte.
 
+## Změna sériového portu
+
+V nabídce integrace zvolte **Překonfigurovat**. Zadejte nový sériový port;
+integrace jej před uložením otevře a ověří odpověď donglu. Integraci proto není
+nutné odstraňovat a znovu přidávat.
+
+## Diagnostika
+
+V nabídce integrace lze stáhnout diagnostická data obsahující stav spojení,
+firmware, počet pokusů o nové připojení, počet obsazených slotů a rozpoznané
+modely. Diagnostika neobsahuje cestu sériového portu, surové RF zprávy ani ID
+periferií.
+
 ## Změna registrovaných periferií
 
-Seznam periferií se čte ze slotů donglu při načtení integrace a po obnovení
-spojení. Pokud se obsah slotů změní, znovu načtěte integraci nebo restartujte
-Home Assistant, aby se vytvořily odpovídající entity.
+Po úspěšném nastavení je v postranním panelu dostupná položka **Turris
+Gadgets**. Správce v ní může zobrazit všech 32 slotů, přidat čidlo podle jeho
+osmimístného ID, načíst kód fotoaparátem, odebrat jednotlivé čidlo a sledovat
+přijaté zprávy v reálném čase. Po změně slotu se příslušné entity přidají nebo
+odstraní okamžitě bez znovunačtení celé integrace.
+
+Podrobný postup a omezení firmwaru popisuje stránka
+[[Správa periferií|Sprava-periferii]].
 
 Tlačítko **Odeslat registrační signál** je určeno pro přijímače. Ve výchozím
 stavu je vypnuté v registru entit a lze je ručně povolit.

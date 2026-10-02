@@ -2,6 +2,7 @@
 
 * [[Současná integrace|Home]]
   * [[Instalace a nastavení|Instalace-a-nastaveni]]
+  * [[Správa periferií|Sprava-periferii]]
   * [[Podporovaná zařízení a entity|Podporovana-zarizeni-a-entity]]
   * [[Řešení problémů|Reseni-problemu]]
 

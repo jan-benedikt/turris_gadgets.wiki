@@ -11,15 +11,23 @@ lokálně, bez cloudové služby.
 ## Začínáme
 
 1. [[Instalace a nastavení|Instalace-a-nastaveni]]
-2. [[Podporovaná zařízení a entity|Podporovana-zarizeni-a-entity]]
-3. [[Řešení problémů|Reseni-problemu]]
+2. [[Správa periferií|Sprava-periferii]]
+3. [[Podporovaná zařízení a entity|Podporovana-zarizeni-a-entity]]
+4. [[Řešení problémů|Reseni-problemu]]
 
 ## Hlavní funkce
 
 - nastavení přes uživatelské rozhraní Home Assistantu;
 - lokální push komunikace rychlostí 57 600 Bd;
 - načtení všech 32 registračních slotů při spuštění;
+- interaktivní panel pro přidávání a odebírání čidel v paměti donglu;
+- okamžité přidání a odstranění entit bez restartu či znovunačtení integrace;
+- záloha a obnova všech registračních slotů do souboru JSON;
+- ruční volba modelu pro nerozpoznané periferie;
+- načtení ID čidla fotoaparátem a živý monitor přijatých RF zpráv;
 - automatické obnovení spojení po odpojení USB;
+- změna sériového portu a stažení anonymizované diagnostiky z rozhraní
+  Home Assistantu;
 - binární senzory kontaktu, pohybu, otřesu, kouře, sabotáže, baterie,
   výpadku napájení a stavu relé;
 - aktuální a nastavená teplota termostatu TP-82N;
